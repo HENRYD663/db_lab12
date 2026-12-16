@@ -162,3 +162,5 @@ DELIMITER ;
 CALL e12_stock_total();
 
 SELECT COUNT(*) AS titles, SUM(stock) AS total_copies FROM books;
+
+This line was added for the second upload
